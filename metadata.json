@@ -1,0 +1,8 @@
+
+{
+  "name": "Affiliate Gen Ai",
+  "description": "A professional-grade AI platform for product photography, content creation, and visual marketing tools for affiliates.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
